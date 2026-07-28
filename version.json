@@ -1,0 +1,14 @@
+{
+  "name": "ET IT",
+  "version": "11.0.1",
+  "min_required_version": "8.1.1",
+  "changelog": "-提升性能\n-解决已知问题",
+  "release_date": "2026-07-28 01:42:26",
+  "description": "ET IT - 系统环境重置与设备伪装工具",
+  "package": {
+    "url": "https://github.com/DAF412/ETIT-release/releases/download/v11.0.1/et-it_11.0.1_amd64.deb",
+    "size": 46496506,
+    "sha256": "9c8d19b81813c834dcfd9902eb88bcaa3e84f17cad55df02c0080e7850923187",
+    "filename": "et-it_11.0.1_amd64.deb"
+  }
+}
