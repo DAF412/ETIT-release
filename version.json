@@ -1,14 +1,14 @@
 {
   "name": "ET IT",
-  "version": "12.0.0",
+  "version": "12.1.0",
   "min_required_version": "8.1.1",
-  "changelog": "-修复打包缺失浏览器依赖导致的验证码问题\n-号池/批量注册功能稳定性增强\n-新增验证码配方热更新",
-  "release_date": "2026-07-30 10:22:21",
+  "changelog": "-内置 Chrome/驱动, 装完即用无需单独装浏览器\n-修复打包缺失浏览器依赖导致的验证码问题\n-号池/批量注册功能稳定性增强",
+  "release_date": "2026-07-30 10:46:11",
   "description": "ET IT - 系统环境重置与设备伪装工具",
   "package": {
-    "url": "https://github.com/DAF412/ETIT-release/releases/download/v12.0.0/et-it_12.0.0_amd64.deb",
-    "size": 131117150,
-    "sha256": "5ca637a1e85c0f72988bc732bb4829ec8b2447d750d710f94c1fd8952cc09871",
-    "filename": "et-it_12.0.0_amd64.deb"
+    "url": "https://github.com/DAF412/ETIT-release/releases/download/v12.1.0/et-it_12.1.0_amd64.deb",
+    "size": 281018756,
+    "sha256": "c056d0ad0c8e84b57d92fec4a672081bca3e991a4a64cf565e36ceb39cdc7e74",
+    "filename": "et-it_12.1.0_amd64.deb"
   }
 }
