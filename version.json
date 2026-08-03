@@ -1,14 +1,14 @@
 {
   "name": "ET IT",
-  "version": "13.0.1",
+  "version": "13.0.2",
   "min_required_version": "8.1.1",
   "changelog": "-全新交互体验: 例行提示改为右下角非阻塞 Toast, 不再弹窗打断操作\n-主流程新增进度条, 执行进度一目了然\n-面板展开/收起、开关、按钮全面动效升级\n-内置 Chrome/驱动, 装完即用无需单独装浏览器\n-号池/批量注册功能稳定性增强",
-  "release_date": "2026-08-03 02:11:42",
+  "release_date": "2026-08-03 02:51:17",
   "description": "ET IT - 系统环境重置与设备伪装工具",
   "package": {
-    "url": "https://github.com/DAF412/ETIT-release/releases/download/v13.0.1/et-it_13.0.1_amd64.deb",
-    "size": 281071138,
-    "sha256": "1b1feea6404615be93777c70788d5ace5e1749b8571ecf8f084450e059cdc002",
-    "filename": "et-it_13.0.1_amd64.deb"
+    "url": "https://github.com/DAF412/ETIT-release/releases/download/v13.0.2/et-it_13.0.2_amd64.deb",
+    "size": 281070362,
+    "sha256": "27c68c94c19338c04b7e7285622051b54ec466cb61d58f60737b4e09efa3df18",
+    "filename": "et-it_13.0.2_amd64.deb"
   }
 }
