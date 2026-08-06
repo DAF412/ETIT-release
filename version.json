@@ -3,7 +3,7 @@
   "version": "14.3.1",
   "min_required_version": "8.1.1",
   "changelog": "-新增权益监测: 账号积分/配额/套餐/礼包周期复检, 官方活动变化(如对话200→800)自动提醒\n-隐身补号: 自动注册全程在虚拟屏(Xvfb)运行, 用户不可见\n-自动注册稳定性: 复选框勾选修复、验证码输入框识别修复、服务器建号即入池\n-号池面板统一读取 SQLite 单一真源, 消除\"写了看不到\"\n-面板展开跳变修复: 骨架屏+懒加载+防竞态",
-  "release_date": "2026-08-05 20:05:28",
+  "release_date": "2026-08-05 20:24:46",
   "description": "ET IT - 系统环境重置与设备伪装工具",
   "package": {
     "url": "https://github.com/DAF412/ETIT-release/releases/download/v14.3.1/et-it_14.3.1_amd64.deb",
